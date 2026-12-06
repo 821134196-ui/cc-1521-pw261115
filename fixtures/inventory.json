@@ -1,0 +1,109 @@
+{
+  "scope": {
+    "env": "test",
+    "team": "platform"
+  },
+  "config": {
+    "name": "test-rollout-config",
+    "target_version": "test-cfg-v2",
+    "target_value": "canary-7f3a"
+  },
+  "groups": [
+    {
+      "group": "rg-api",
+      "instances": [
+        {
+          "id": "inst-api-01",
+          "role": "api-server",
+          "zone": "az-a",
+          "agent_version": "2.6.1",
+          "tags": {"env": "test", "team": "platform", "tier": "api"},
+          "config_version": "test-cfg-v1",
+          "config_value": "stable-1a2b"
+        },
+        {
+          "id": "inst-api-02",
+          "role": "api-server",
+          "zone": "az-b",
+          "agent_version": "2.6.1",
+          "tags": {"env": "test", "team": "platform", "tier": "api"},
+          "config_version": "test-cfg-v1",
+          "config_value": "stable-1a2b"
+        },
+        {
+          "id": "inst-api-03",
+          "role": "api-server",
+          "zone": "az-a",
+          "agent_version": "2.6.0",
+          "tags": {"env": "test", "team": "platform", "tier": "api"},
+          "config_version": "test-cfg-v1",
+          "config_value": "stable-1a2b"
+        }
+      ]
+    },
+    {
+      "group": "rg-pay",
+      "instances": [
+        {
+          "id": "inst-pay-01",
+          "role": "payment-api",
+          "zone": "az-b",
+          "agent_version": "2.6.1",
+          "tags": {"env": "test", "team": "platform", "tier": "pay"},
+          "config_version": "test-cfg-v1",
+          "config_value": "stable-1a2b"
+        },
+        {
+          "id": "inst-pay-02",
+          "role": "payment-api",
+          "zone": "az-a",
+          "agent_version": "2.5.9",
+          "tags": {"env": "test", "team": "platform", "tier": "pay"},
+          "config_version": "test-cfg-v1",
+          "config_value": "stable-1a2b"
+        },
+        {
+          "id": "inst-pay-03",
+          "role": "payment-api",
+          "zone": "az-c",
+          "agent_version": "2.6.1",
+          "tags": {"env": "test", "team": "platform", "tier": "pay"},
+          "config_version": "test-cfg-v1",
+          "config_value": "stable-1a2b"
+        }
+      ]
+    },
+    {
+      "group": "rg-worker",
+      "instances": [
+        {
+          "id": "inst-worker-01",
+          "role": "job-worker",
+          "zone": "az-c",
+          "agent_version": "2.6.1",
+          "tags": {"env": "test", "team": "platform", "tier": "worker"},
+          "config_version": "test-cfg-v1",
+          "config_value": "stable-1a2b"
+        },
+        {
+          "id": "inst-worker-02",
+          "role": "job-worker",
+          "zone": "az-a",
+          "agent_version": "2.6.1",
+          "tags": {"env": "test", "team": "platform", "tier": "worker"},
+          "config_version": "test-cfg-v1",
+          "config_value": "stable-1a2b"
+        },
+        {
+          "id": "inst-worker-03",
+          "role": "job-worker",
+          "zone": "az-b",
+          "agent_version": "2.6.0",
+          "tags": {"env": "test", "team": "platform", "tier": "worker"},
+          "config_version": "test-cfg-v1",
+          "config_value": "stable-1a2b"
+        }
+      ]
+    }
+  ]
+}

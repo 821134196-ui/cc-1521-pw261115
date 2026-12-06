@@ -1,0 +1,2 @@
+# This project uses only the Python 3.11 standard library.
+# No third-party packages are required to run the orchestrator or its tests.

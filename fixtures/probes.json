@@ -1,0 +1,92 @@
+{
+  "observed_tick": 0,
+  "note": "One probe snapshot used by `ops_orchestrator collect`. inst-api-03 and inst-worker-03 have no probe in this round; inst-ghost-09 reports probes but is absent from inventory.",
+  "probes": [
+    {
+      "instance_id": "inst-api-01",
+      "observed_tick": 0,
+      "health": "healthy",
+      "loaded_version": "test-cfg-v1",
+      "loaded_value": "stable-1a2b",
+      "maintenance": false,
+      "load_state": "idle",
+      "last_error": null
+    },
+    {
+      "instance_id": "inst-api-02",
+      "observed_tick": 0,
+      "health": "healthy",
+      "loaded_version": "test-cfg-v1",
+      "loaded_value": "stable-1a2b",
+      "maintenance": false,
+      "load_state": "idle",
+      "last_error": null
+    },
+    {
+      "instance_id": "inst-pay-01",
+      "observed_tick": 0,
+      "health": "healthy",
+      "loaded_version": "test-cfg-v1",
+      "loaded_value": "stable-1a2b",
+      "maintenance": false,
+      "load_state": "idle",
+      "last_error": null
+    },
+    {
+      "instance_id": "inst-pay-02",
+      "observed_tick": 0,
+      "health": "healthy",
+      "loaded_version": "test-cfg-v1",
+      "loaded_value": "stable-1a2b",
+      "maintenance": false,
+      "load_state": "idle",
+      "last_error": null
+    },
+    {
+      "instance_id": "inst-pay-03",
+      "observed_tick": 0,
+      "health": "healthy",
+      "loaded_version": "test-cfg-v1",
+      "loaded_value": "stable-1a2b",
+      "maintenance": false,
+      "load_state": "idle",
+      "last_error": null
+    },
+    {
+      "instance_id": "inst-worker-01",
+      "observed_tick": 0,
+      "health": "healthy",
+      "loaded_version": "test-cfg-v1",
+      "loaded_value": "stable-1a2b",
+      "maintenance": false,
+      "load_state": "idle",
+      "last_error": null
+    },
+    {
+      "instance_id": "inst-worker-02",
+      "observed_tick": 0,
+      "health": "degraded",
+      "loaded_version": "test-cfg-v1",
+      "loaded_value": "stable-1a2b",
+      "maintenance": false,
+      "load_state": "idle",
+      "last_error": "probe latency above threshold (p99=820ms)"
+    },
+    {
+      "instance_id": "inst-ghost-09",
+      "observed_tick": 0,
+      "health": "healthy",
+      "loaded_version": "test-cfg-v1",
+      "loaded_value": "stable-1a2b",
+      "maintenance": false,
+      "load_state": "idle",
+      "last_error": null
+    }
+  ],
+  "orphan_probes": [
+    {
+      "instance_id": "inst-ghost-09",
+      "reason": "probe reports an instance not present in inventory"
+    }
+  ]
+}
